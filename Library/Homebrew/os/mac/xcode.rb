@@ -29,6 +29,7 @@ module OS
         when "13" then "15.2"
         when "12" then "14.2"
         when "11" then "13.2.1"
+        when "10" then "12.4"
         else
           raise "macOS '#{macos}' is invalid" unless macos.prerelease?
 

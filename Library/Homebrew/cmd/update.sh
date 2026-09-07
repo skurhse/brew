@@ -41,6 +41,8 @@ macos_version_name()
   then
     # odisabled: remove support for Big Sur and macOS x86_64 September (or later) 2027
     echo "big_sur"
+  else
+    echo "catalina"
   fi
 }
 

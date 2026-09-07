@@ -381,7 +381,7 @@ HOMEBREW_MACOS_NEWEST_SUPPORTED="27"
 # - `os-version min` in package/Distribution.xml
 # - https://github.com/Homebrew/install/blob/HEAD/install.sh
 HOMEBREW_MACOS_OLDEST_SUPPORTED="15"
-HOMEBREW_MACOS_OLDEST_ALLOWED="11"
+HOMEBREW_MACOS_OLDEST_ALLOWED="10.15"
 
 setup-os-details
 check-curl-version

@@ -21,7 +21,6 @@ class MacOSRequirement < Requirement
   # Keep both arrays so we can keep the deprecation/disabling code the same.
   # Treat these like odeprecated/odisabled in terms of deprecation/disabling.
   DISABLED_MACOS_VERSIONS = [
-    :catalina,
     :mojave,
     :high_sierra,
     :sierra,

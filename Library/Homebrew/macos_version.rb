@@ -43,7 +43,6 @@ class MacOSVersion < Version
   #       `DISABLED_MACOS_VERSIONS` in `MacOSRequirement`.
   # NOTE: Active symbols must match `macos_version_name` in `cmd/update.sh`.
   symbols = RELEASES.except(
-    :catalina,
     :mojave,
     :high_sierra,
     :sierra,
